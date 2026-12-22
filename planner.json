@@ -1,0 +1,102 @@
+{
+ "versione": 1,
+ "mesi": [
+  "2026-10",
+  "2026-11",
+  "2026-12",
+  "2027-01"
+ ],
+ "live": [
+  {
+   "inizio": "2026-12-17T12:25+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "o",
+   "pilastri": [],
+   "minuti": 50,
+   "link": "https://www.twitch.tv/videos/2961152693"
+  },
+  {
+   "inizio": "2026-12-17T16:36+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 108,
+   "link": "https://www.twitch.tv/videos/2961286978"
+  },
+  {
+   "inizio": "2026-12-17T22:39+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 72,
+   "link": "https://www.twitch.tv/videos/2961566410"
+  },
+  {
+   "inizio": "2026-12-18T23:29+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 67,
+   "link": "https://www.twitch.tv/videos/2962499085"
+  },
+  {
+   "inizio": "2026-12-19T09:56+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 72,
+   "link": "https://www.twitch.tv/videos/2962895443"
+  },
+  {
+   "inizio": "2026-12-20T20:19+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 132,
+   "link": "https://www.twitch.tv/videos/2964264936"
+  },
+  {
+   "inizio": "2026-12-21T23:05+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 65,
+   "link": "https://www.twitch.tv/videos/2965293871"
+  },
+  {
+   "inizio": "2026-12-22T09:56+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 55,
+   "link": "https://www.twitch.tv/videos/2965692508"
+  },
+  {
+   "inizio": "2026-12-22T14:34+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 71,
+   "link": "https://www.twitch.tv/videos/2965816887"
+  },
+  {
+   "inizio": "2026-12-22T16:23+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [],
+   "minuti": 114,
+   "link": "https://www.twitch.tv/videos/2965882579"
+  }
+ ],
+ "cambiato": "2026-12-22T22:17:33+01:00"
+}
