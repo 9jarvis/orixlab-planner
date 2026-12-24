@@ -12,7 +12,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "o",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 50,
    "link": "https://www.twitch.tv/videos/2961152693"
   },
@@ -21,7 +23,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 108,
    "link": "https://www.twitch.tv/videos/2961286978"
   },
@@ -30,7 +34,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 72,
    "link": "https://www.twitch.tv/videos/2961566410"
   },
@@ -39,7 +45,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 67,
    "link": "https://www.twitch.tv/videos/2962499085"
   },
@@ -48,7 +56,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 72,
    "link": "https://www.twitch.tv/videos/2962895443"
   },
@@ -57,7 +67,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 132,
    "link": "https://www.twitch.tv/videos/2964264936"
   },
@@ -66,7 +78,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 65,
    "link": "https://www.twitch.tv/videos/2965293871"
   },
@@ -75,7 +89,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 55,
    "link": "https://www.twitch.tv/videos/2965692508"
   },
@@ -84,7 +100,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 71,
    "link": "https://www.twitch.tv/videos/2965816887"
   },
@@ -93,7 +111,9 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
+   "pilastri": [
+    "gaming"
+   ],
    "minuti": 114,
    "link": "https://www.twitch.tv/videos/2965882579"
   },
@@ -102,10 +122,12 @@
    "fine": null,
    "stato": "fatta",
    "titolo": "FORZA HORIZON 6",
-   "pilastri": [],
-   "minuti": null,
+   "pilastri": [
+    "gaming"
+   ],
+   "minuti": 81,
    "link": "https://www.twitch.tv/videos/2967780860"
   }
  ],
- "cambiato": "2026-12-24T18:05:07+01:00"
+ "cambiato": "2026-12-24T21:05:01+01:00"
 }
