@@ -127,7 +127,18 @@
    ],
    "minuti": 81,
    "link": "https://www.twitch.tv/videos/2967780860"
+  },
+  {
+   "inizio": "2026-12-25T21:55+01:00",
+   "fine": null,
+   "stato": "fatta",
+   "titolo": "FORZA HORIZON 6",
+   "pilastri": [
+    "gaming"
+   ],
+   "minuti": 48,
+   "link": "https://www.twitch.tv/videos/2968739291"
   }
  ],
- "cambiato": "2026-12-24T21:05:01+01:00"
+ "cambiato": "2026-12-26T00:05:02+01:00"
 }
